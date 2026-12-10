@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "0.8.0",
+  "versionCode": 9,
+  "versionName": "0.8.1",
   "apkUrl": "https://github.com/rui-cunha-testing-websites/widget-hon-aircon-updates/releases/latest/download/app-debug.apk",
   "updateUrl": "https://github.com/rui-cunha-testing-websites/widget-hon-aircon-updates/releases/latest",
-  "message": "Atualizações via espelho público — a app já encontra a nova versão sem login no GitHub."
+  "message": "Corrige o erro Cannot set request property after connection is made na verificação de atualizações."
 }
