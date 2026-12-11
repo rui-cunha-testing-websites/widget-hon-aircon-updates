@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "0.8.1",
+  "versionCode": 10,
+  "versionName": "0.9.0",
   "apkUrl": "https://github.com/rui-cunha-testing-websites/widget-hon-aircon-updates/releases/latest/download/app-debug.apk",
   "updateUrl": "https://github.com/rui-cunha-testing-websites/widget-hon-aircon-updates/releases/latest",
-  "message": "Corrige o erro Cannot set request property after connection is made na verificação de atualizações."
+  "message": "UI alinhada com Material 3 e mandatos Android: alvos 48dp, contraste, PT-PT, widget glanceable, ± temperatura."
 }
