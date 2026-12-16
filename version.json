@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "0.9.5",
+  "versionCode": 16,
+  "versionName": "0.9.6",
   "apkUrl": "https://github.com/rui-cunha-testing-websites/widget-hon-aircon-updates/releases/latest/download/app-debug.apk",
   "updateUrl": "https://github.com/rui-cunha-testing-websites/widget-hon-aircon-updates/releases/latest",
-  "message": "Desligar todos com confirmação no widget, puxar para atualizar, aviso de dados antigos e nomes guardados ao terminar."
+  "message": "Visual renovado: botões −1/+1 corrigidos, cartões mais limpos, ecrã sem sobreposição com a barra de estado."
 }
