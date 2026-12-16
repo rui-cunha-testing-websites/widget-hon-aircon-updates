@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "0.9.2",
+  "versionCode": 13,
+  "versionName": "0.9.3",
   "apkUrl": "https://github.com/rui-cunha-testing-websites/widget-hon-aircon-updates/releases/latest/download/app-debug.apk",
   "updateUrl": "https://github.com/rui-cunha-testing-websites/widget-hon-aircon-updates/releases/latest",
-  "message": "Assinatura estável: depois de desinstalar uma vez, as atualizações passam a instalar por cima."
+  "message": "Temperatura alvo com −1/+1 e seletor (NumberPicker). Também no widget."
 }
