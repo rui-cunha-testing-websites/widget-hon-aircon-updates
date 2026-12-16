@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "0.9.4",
+  "versionCode": 15,
+  "versionName": "0.9.5",
   "apkUrl": "https://github.com/rui-cunha-testing-websites/widget-hon-aircon-updates/releases/latest/download/app-debug.apk",
   "updateUrl": "https://github.com/rui-cunha-testing-websites/widget-hon-aircon-updates/releases/latest",
-  "message": "Confirmação ao desligar todos, modo em cada cartão, erros por divisão, TV removida."
+  "message": "Desligar todos com confirmação no widget, puxar para atualizar, aviso de dados antigos e nomes guardados ao terminar."
 }
