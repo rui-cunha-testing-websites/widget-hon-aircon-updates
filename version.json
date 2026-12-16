@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "0.11.0",
+  "versionCode": 19,
+  "versionName": "0.12.0",
   "apkUrl": "https://github.com/rui-cunha-testing-websites/widget-hon-aircon-updates/releases/latest/download/app-debug.apk",
   "updateUrl": "https://github.com/rui-cunha-testing-websites/widget-hon-aircon-updates/releases/latest",
-  "message": "Novo: separadores Casa e TV. Frigorífico, máquina de lavar e de secar LG (ThinQ) com avisos de fim de ciclo, e comando da TV LG (volume, canais, entradas, apps) pela rede local. Configure em Definições > LG.",
-  "messageEn": "New: Home and TV tabs. LG fridge, washer and dryer (ThinQ) with cycle-finished alerts, and LG TV remote (volume, channels, inputs, apps) over your Wi-Fi. Set up in Settings > LG."
+  "message": "Novo: separador Agendamentos (cria e edita horários para o ar condicionado, a TV e as máquinas LG), navegação em baixo, tema claro/escuro/Material You, botões e textos mais acessíveis, repetição ao manter premido, configuração do widget e avisos melhores.",
+  "messageEn": "New: Schedules tab (create and edit timers for the air conditioners, TV and LG machines), bottom navigation, light/dark/Material You theme, more accessible buttons and text, press-and-hold to repeat, widget settings and better notifications."
 }
