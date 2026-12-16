@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "0.10.0",
+  "versionCode": 18,
+  "versionName": "0.11.0",
   "apkUrl": "https://github.com/rui-cunha-testing-websites/widget-hon-aircon-updates/releases/latest/download/app-debug.apk",
   "updateUrl": "https://github.com/rui-cunha-testing-websites/widget-hon-aircon-updates/releases/latest",
-  "message": "Opções como na app Haier: modo Automático e Desumidificar, temperatura e ventilação de cada botão por divisão, UV/Saúde, Turbo, Eco e mais. App também em inglês (Definições > Idioma).",
-  "messageEn": "Haier-style options: Auto and Dry modes, per-room temperature and fan speed for each button, UV/Health, Turbo, Eco and more. The app is now also in English (Settings > Language)."
+  "message": "Novo: separadores Casa e TV. Frigorífico, máquina de lavar e de secar LG (ThinQ) com avisos de fim de ciclo, e comando da TV LG (volume, canais, entradas, apps) pela rede local. Configure em Definições > LG.",
+  "messageEn": "New: Home and TV tabs. LG fridge, washer and dryer (ThinQ) with cycle-finished alerts, and LG TV remote (volume, channels, inputs, apps) over your Wi-Fi. Set up in Settings > LG."
 }
