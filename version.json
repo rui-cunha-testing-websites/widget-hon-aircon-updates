@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "0.9.3",
+  "versionCode": 14,
+  "versionName": "0.9.4",
   "apkUrl": "https://github.com/rui-cunha-testing-websites/widget-hon-aircon-updates/releases/latest/download/app-debug.apk",
   "updateUrl": "https://github.com/rui-cunha-testing-websites/widget-hon-aircon-updates/releases/latest",
-  "message": "Temperatura alvo com −1/+1 e seletor (NumberPicker). Também no widget."
+  "message": "Confirmação ao desligar todos, modo em cada cartão, erros por divisão, TV removida."
 }
