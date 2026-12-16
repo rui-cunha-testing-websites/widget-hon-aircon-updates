@@ -1,7 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "0.9.6",
+  "versionCode": 17,
+  "versionName": "0.10.0",
   "apkUrl": "https://github.com/rui-cunha-testing-websites/widget-hon-aircon-updates/releases/latest/download/app-debug.apk",
   "updateUrl": "https://github.com/rui-cunha-testing-websites/widget-hon-aircon-updates/releases/latest",
-  "message": "Visual renovado: botões −1/+1 corrigidos, cartões mais limpos, ecrã sem sobreposição com a barra de estado."
+  "message": "Opções como na app Haier: modo Automático e Desumidificar, temperatura e ventilação de cada botão por divisão, UV/Saúde, Turbo, Eco e mais. App também em inglês (Definições > Idioma).",
+  "messageEn": "Haier-style options: Auto and Dry modes, per-room temperature and fan speed for each button, UV/Health, Turbo, Eco and more. The app is now also in English (Settings > Language)."
 }
