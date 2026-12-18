@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "0.12.0",
+  "versionCode": 20,
+  "versionName": "0.12.1",
   "apkUrl": "https://github.com/rui-cunha-testing-websites/widget-hon-aircon-updates/releases/latest/download/app-debug.apk",
   "updateUrl": "https://github.com/rui-cunha-testing-websites/widget-hon-aircon-updates/releases/latest",
-  "message": "Novo: separador Agendamentos (cria e edita horários para o ar condicionado, a TV e as máquinas LG), navegação em baixo, tema claro/escuro/Material You, botões e textos mais acessíveis, repetição ao manter premido, configuração do widget e avisos melhores.",
-  "messageEn": "New: Schedules tab (create and edit timers for the air conditioners, TV and LG machines), bottom navigation, light/dark/Material You theme, more accessible buttons and text, press-and-hold to repeat, widget settings and better notifications."
+  "message": "Melhorias: os botões da TV mostram quando um comando está a ser enviado, as divisões do clima podem ser reordenadas, o widget usa as cores do sistema (Material You) e os botões têm efeito ao toque.",
+  "messageEn": "Improvements: TV buttons show when a command is being sent, climate rooms can be reordered, the widget uses system colours (Material You), and buttons have touch ripples."
 }
