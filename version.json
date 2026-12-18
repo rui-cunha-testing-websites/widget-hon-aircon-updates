@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "0.12.1",
+  "versionCode": 21,
+  "versionName": "0.13.0",
   "apkUrl": "https://github.com/rui-cunha-testing-websites/widget-hon-aircon-updates/releases/latest/download/app-debug.apk",
   "updateUrl": "https://github.com/rui-cunha-testing-websites/widget-hon-aircon-updates/releases/latest",
-  "message": "Melhorias: os botões da TV mostram quando um comando está a ser enviado, as divisões do clima podem ser reordenadas, o widget usa as cores do sistema (Material You) e os botões têm efeito ao toque.",
-  "messageEn": "Improvements: TV buttons show when a command is being sent, climate rooms can be reordered, the widget uses system colours (Material You), and buttons have touch ripples."
+  "message": "Novo (beta): aspirador robô Dreame. Em Definições > Aspirador Dreame, liga a conta Dreamehome (com palavra-passe) e controla-o na aba Eletrodomésticos: iniciar, pausar, base, sucção, água, modo, base de lavagem e manutenção.",
+  "messageEn": "New (beta): Dreame robot vacuum. In Settings > Dreame vacuum, connect your Dreamehome account (with a password) and control it from the Appliances tab: start, pause, dock, suction, water, mode, base station and maintenance."
 }
