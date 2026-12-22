@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "0.13.0",
+  "versionCode": 22,
+  "versionName": "0.13.1",
   "apkUrl": "https://github.com/rui-cunha-testing-websites/widget-hon-aircon-updates/releases/latest/download/app-debug.apk",
   "updateUrl": "https://github.com/rui-cunha-testing-websites/widget-hon-aircon-updates/releases/latest",
-  "message": "Novo (beta): aspirador robô Dreame. Em Definições > Aspirador Dreame, liga a conta Dreamehome (com palavra-passe) e controla-o na aba Eletrodomésticos: iniciar, pausar, base, sucção, água, modo, base de lavagem e manutenção.",
-  "messageEn": "New (beta): Dreame robot vacuum. In Settings > Dreame vacuum, connect your Dreamehome account (with a password) and control it from the Appliances tab: start, pause, dock, suction, water, mode, base station and maintenance."
+  "message": "Correção: ao deslizar o ecrã, os botões − e + (temperatura, volume e canal) já não são ativados sem querer.",
+  "messageEn": "Fix: scrolling the screen no longer triggers the − and + buttons (temperature, volume and channel) by accident."
 }
